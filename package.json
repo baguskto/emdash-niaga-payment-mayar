@@ -1,0 +1,75 @@
+{
+  "name": "emdash-niaga-payment-mayar",
+  "version": "0.1.0",
+  "description": "Mayar payments for EmDash commerce (Niaga): hosted invoices with QRIS, virtual accounts and e-wallets, token webhooks with a re-check, actual and estimated gateway fees, invoice closing, and a marker for shared Mayar accounts.",
+  "license": "MIT",
+  "author": "Bagus Kurnianto Labamu",
+  "type": "module",
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/baguskto/emdash-niaga-payment-mayar.git"
+  },
+  "homepage": "https://github.com/baguskto/emdash-niaga-payment-mayar#readme",
+  "bugs": "https://github.com/baguskto/emdash-niaga-payment-mayar/issues",
+  "keywords": [
+    "emdash",
+    "emdash-plugin",
+    "ecommerce",
+    "indonesia",
+    "niaga",
+    "payments",
+    "payment-gateway",
+    "mayar",
+    "qris",
+    "virtual-account",
+    "ewallet"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./runtime": {
+      "types": "./dist/runtime.d.ts",
+      "import": "./dist/runtime.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src",
+    "CHANGELOG.md",
+    "README.md",
+    "README.id.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@11.9.0",
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepack": "rm -rf dist && tsc -p tsconfig.build.json"
+  },
+  "peerDependencies": {
+    "emdash": ">=1.7.0 <2",
+    "emdash-niaga-commerce-contracts": "^0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "emdash": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "emdash": "1.7.0",
+    "emdash-niaga-commerce-contracts": "^0.1.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

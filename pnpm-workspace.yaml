@@ -1,0 +1,10 @@
+# emdash-niaga-commerce-contracts 0.1.0 ships a built dist/ but still declares a `prepare` script; nothing needs to run.
+allowBuilds:
+  emdash-niaga-commerce-contracts: false
+minimumReleaseAgeExclude:
+  - '@emdash-cms/admin@1.7.0'
+  - '@emdash-cms/auth@1.7.0'
+  - '@emdash-cms/blocks@1.7.0'
+  - '@emdash-cms/gutenberg-to-portable-text@1.7.0'
+  - emdash@1.7.0
+  - emdash-niaga-commerce-contracts@0.1.0
