@@ -56,7 +56,7 @@
   },
   "peerDependencies": {
     "emdash": ">=1.7.0 <2",
-    "emdash-niaga-commerce-contracts": "^0.1.0"
+    "emdash-niaga-commerce-contracts": "^0.2.0"
   },
   "peerDependenciesMeta": {
     "emdash": {
@@ -65,7 +65,7 @@
   },
   "devDependencies": {
     "emdash": "1.7.0",
-    "emdash-niaga-commerce-contracts": "^0.1.0",
+    "emdash-niaga-commerce-contracts": "^0.2.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
