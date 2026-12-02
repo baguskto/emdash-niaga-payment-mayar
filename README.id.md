@@ -186,6 +186,14 @@ pnpm test        # tanpa jaringan: API Mayar tiruan dari respons yang direkam
 pnpm build       # ESM dan .d.ts di dist/
 ```
 
+Tes mencakup tes Mayar dari FaRaQueen (marker dan redirect invoice, fetch global di Workers, parsing biaya, keluarga
+metode, estimasi), verifikasi webhook, replay dan token salah, pemetaan biaya, jalur close dan error, entry runtime
+EmDash dengan `definePlugin` asli dari `emdash` 1.7, dan suite conformance dari
+`emdash-niaga-commerce-contracts/conformance`. Tidak ada tes yang membuat invoice atau pembayaran di akun sungguhan.
+
+Dicek manual pada 2 Des 2026: situs EmDash 1.7.0 (Astro 7, adapter Cloudflare) dengan `niagaPaymentMayar()` di
+`astro.config.mjs` berhasil di-build, entry runtime ikut ter-bundle, dan situs jalan di workerd (`astro preview`).
+
 Commit hanya dibuat oleh maintainer; hook `commit-msg` dan workflow `authorship` memastikannya.
 
 ## Lisensi

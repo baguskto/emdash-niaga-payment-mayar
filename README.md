@@ -240,6 +240,10 @@ EmDash runtime entry against the real `emdash` 1.7 `definePlugin`, and the contr
 `emdash-niaga-commerce-contracts/conformance`. Fixtures are shaped from FaRaQueen's stored Mayar payloads, the shared
 webhook router's fixtures and read-only calls; no test creates an invoice or a payment on a real account.
 
+Checked by hand on 2 Dec 2026: an EmDash 1.7.0 site (Astro 7, Cloudflare adapter) with `niagaPaymentMayar()` in
+`astro.config.mjs` builds, bundles the runtime entry, and boots under workerd (`astro preview`) serving pages and
+plugin routes.
+
 Commits are authored by the maintainer only; a `commit-msg` hook and the `authorship` workflow enforce it.
 
 ## Licence
