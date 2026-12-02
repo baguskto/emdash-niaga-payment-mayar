@@ -2,7 +2,15 @@
 
 All notable changes to `emdash-niaga-payment-mayar`.
 
-## 0.1.0 (unreleased)
+## 0.1.1 (2 Dec 2026)
+
+### Changed
+
+- Implements contract `^0.3.0` (`MAYAR_CONTRACT_RANGE`), for `emdash-niaga-commerce` 0.1.1 and
+  `emdash-niaga-commerce-contracts` 0.3.0. Under the 0.x rule a 0.3.0 registry refuses a provider declaring `^0.2.0`.
+  No change to the adapter: contracts 0.3.0 adds print-side fields only.
+
+## 0.1.0 (2 Dec 2026)
 
 Implements `PaymentProvider` from `emdash-niaga-commerce-contracts` (contract `^0.1.0`) on Mayar Headless API v2.
 

@@ -48,6 +48,7 @@ pnpm add emdash-niaga-payment-mayar emdash-niaga-commerce-contracts
 ```
 
 `emdash-niaga-commerce-contracts` adalah peer dependency yang dipakai bersama core commerce dan plugin Niaga lainnya.
+Versi 0.1.1 mengimplementasikan contract `^0.3.0` (`emdash-niaga-commerce` 0.1.1); 0.1.0 untuk `^0.2.0` (core 0.1.0).
 `emdash` adalah peer opsional: adapter-nya bisa jalan di mana saja, hanya entry `runtime` yang butuh EmDash 1.7 ke atas.
 
 ## Memasang di situs EmDash

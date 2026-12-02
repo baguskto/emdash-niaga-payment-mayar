@@ -44,7 +44,7 @@ export const MAYAR_PROVIDER_ID = PROVIDER;
  * The contract version this adapter was written and tested against. A literal on purpose: reading CONTRACT_VERSION
  * from the installed contracts package would always match and defeat core's compatibility check.
  */
-export const MAYAR_CONTRACT_RANGE = "^0.2.0";
+export const MAYAR_CONTRACT_RANGE = "^0.3.0";
 
 export const MAYAR_CAPABILITIES: PaymentCapabilities = {
 	refunds: "manual",

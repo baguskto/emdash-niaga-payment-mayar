@@ -1,6 +1,6 @@
 {
   "name": "emdash-niaga-payment-mayar",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Mayar payments for EmDash commerce (Niaga): hosted invoices with QRIS, virtual accounts and e-wallets, token webhooks with a re-check, actual and estimated gateway fees, invoice closing, and a marker for shared Mayar accounts.",
   "license": "MIT",
   "author": "Bagus Kurnianto Labamu",
@@ -56,7 +56,7 @@
   },
   "peerDependencies": {
     "emdash": ">=1.7.0 <2",
-    "emdash-niaga-commerce-contracts": "^0.2.0"
+    "emdash-niaga-commerce-contracts": "^0.3.0"
   },
   "peerDependenciesMeta": {
     "emdash": {
@@ -65,7 +65,7 @@
   },
   "devDependencies": {
     "emdash": "1.7.0",
-    "emdash-niaga-commerce-contracts": "^0.2.0",
+    "emdash-niaga-commerce-contracts": "github:baguskto/emdash-niaga-commerce#8fab86d4010885f5eef55ed8072dc5a9824c9ca6&path:packages/contracts",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },

@@ -10,7 +10,7 @@
 import { MAYAR_SETTINGS_SCHEMA, type MayarSettingsInput } from "./settings.js";
 
 export const MAYAR_PLUGIN_ID = "niaga-payment-mayar";
-export const MAYAR_PLUGIN_VERSION = "0.1.0";
+export const MAYAR_PLUGIN_VERSION = "0.1.1";
 export const MAYAR_PLUGIN_NAME = "Niaga Payments: Mayar";
 export const MAYAR_PLUGIN_DESCRIPTION = "QRIS, virtual accounts and e-wallets through Mayar for Niaga commerce.";
 

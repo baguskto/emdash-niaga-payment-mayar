@@ -54,7 +54,7 @@ describe("EmDash runtime entry (real emdash 1.7 definePlugin)", () => {
 	});
 
 	it("declares the contract version it was written for, and it matches the installed contracts", () => {
-		expect(MAYAR_CONTRACT_RANGE).toBe("^0.2.0");
+		expect(MAYAR_CONTRACT_RANGE).toBe("^0.3.0");
 		expect(isCompatible(MAYAR_CONTRACT_RANGE)).toBe(true);
 	});
 });
